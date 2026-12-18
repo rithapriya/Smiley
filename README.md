@@ -1,5 +1,6 @@
 # Ex07 Smiley Drawing using HTML5 Canvas
-## Date:
+## Date: 18/12/2026
+# Reference Number : 26012923
 ## AIM:
 To design a web application to draw a smiley face using HTML5 Canvas and JavaScript.
 ## DESIGN STEPS:
